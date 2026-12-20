@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:keepScreenOn="true" android:background="#000">
+
+    <com.pedro.library.view.OpenGlView
+        android:id="@+id/glView"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="vertical"
+        android:background="#99000000" android:padding="6dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText android:id="@+id/etUrl" android:layout_width="0dp" android:layout_weight="3"
+                android:layout_height="wrap_content" android:hint="rtmp://a.rtmp.youtube.com/live2"
+                android:text="rtmp://a.rtmp.youtube.com/live2" android:textColor="#fff"
+                android:textColorHint="#aaa" android:textSize="12sp" android:inputType="textUri" />
+            <EditText android:id="@+id/etKey" android:layout_width="0dp" android:layout_weight="2"
+                android:layout_height="wrap_content" android:hint="Stream key"
+                android:textColor="#fff" android:textColorHint="#aaa" android:textSize="12sp" />
+            <Button android:id="@+id/btnLive" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="LIVE শুরু" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText android:id="@+id/etHome" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="HOME" android:textColor="#fff"
+                android:textSize="12sp" android:maxLength="10" />
+            <Button android:id="@+id/btnHomeGoal" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="হোম +১" />
+            <Button android:id="@+id/btnHomeMinus" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="-১" />
+            <Button android:id="@+id/btnTimer" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="টাইমার" />
+            <Button android:id="@+id/btnAwayGoal" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="অ্যাওয়ে +১" />
+            <Button android:id="@+id/btnAwayMinus" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="-১" />
+            <EditText android:id="@+id/etAway" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="AWAY" android:textColor="#fff"
+                android:textSize="12sp" android:maxLength="10" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
